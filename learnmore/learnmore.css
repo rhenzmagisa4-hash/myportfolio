@@ -1,0 +1,81 @@
+.aboutm{
+    color: rgb(166, 166, 135);
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold';
+    font-size: 3vw;
+    top: 5vh;
+    left: 5vw;
+    position: absolute;
+    height: auto;
+}
+.perso{
+    color: rgb(166, 166, 135);
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 3vw;
+    top: 20vh;
+    left: 15vw;
+    position: absolute;
+}
+.fname{
+    color: rgb(166, 166, 135);
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 2vw;
+    top: 30vh;
+    left: 18vw;
+    position: absolute;
+}
+.name{
+    color: rgb(166, 166, 135);
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 2vw;
+    top: 35vh;
+    left: 18vw;
+    position: absolute;
+}
+.age{
+    color: rgb(166, 166, 135);
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 2vw;
+    top: 40vh;
+    left: 18vw;
+    position: absolute;
+}
+.ag{
+    color: rgb(166, 166, 135);
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 2vw;
+    top: 45vh;
+    left: 18vw;
+    position: absolute;
+}
+.nation{
+    color: rgb(166, 166, 135);
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 2vw;
+    top: 50vh;
+    left: 18vw;
+    position: absolute;
+}
+.natio{
+    color: rgb(166, 166, 135);
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 2vw;
+    top: 55vh;
+    left: 18vw;
+    position: absolute;
+}
+.birthplace{
+    color: rgb(166, 166, 135);
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 2vw;
+    top: 60vh;
+    left: 18vw;
+    position: absolute;
+}
+.birthp{
+    color: rgb(166, 166, 135);
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 2vw;
+    top: 65vh;
+    left: 18vw;
+    position: absolute;
+}

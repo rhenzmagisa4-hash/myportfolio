@@ -1,0 +1,43 @@
+.social{
+    color: rgb(71, 63, 50);
+    font-size: 45px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    justify-content: center;
+    align-items: center;
+}
+.fb{
+    color: rgb(71, 63, 50);
+    font-size: 30px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    position: absolute;
+    top: 70px;
+    left:100px;
+    vertical-align: middle;
+}
+.fbb{
+    color: rgb(71, 63, 50);
+    font-size: 30px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    position: absolute;
+    top: 100px;
+    left:300px;
+    vertical-align: middle;
+}
+.insta{
+    color: rgb(71, 63, 50);
+    font-size: 30px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    position: absolute;
+    top: 150px;
+    left:100px;
+    vertical-align: middle;
+}
+.instabg{
+    color: rgb(71, 63, 50);
+    font-size: 30px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    position: absolute;
+    top: 190px;
+    left:300px;
+    vertical-align: middle;
+}
